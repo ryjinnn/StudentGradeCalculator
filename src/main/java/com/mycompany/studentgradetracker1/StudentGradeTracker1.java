@@ -10,6 +10,8 @@ public class StudentGradeTracker1 {
         String[] remarks = new String[100];
         int count = 0;
         int choice = 0;
+        int grade = 0;
+        boolean valid = false;
 
             do {
                 String menu = "STUDENT GRADE TRACKER\n\n"
@@ -41,16 +43,26 @@ public class StudentGradeTracker1 {
                           names[count] = name;
 
                              for(int i=0;i<3;i++){
-                                 int grade = Integer.parseInt(JOptionPane.showInputDialog("Enter grade: ");
-
-                                 while (grade<0||grade>100)  {
-                                     JOptionPane.showMessageDialog(null, "Invalid! Grade must be 0 to 100 only.");
-                                     grade = Integer.parseInt(JOptionPane.showInputDialog("Enter geade" + (i+1) + " (0-100):");
-                                 }
-                                 grades{count}{i} = grade;
+                                  while (valid == false) {
+                                      String gradeInput = JOptionPane.showInputDialog("Enter grade " + (i + 1) + " (0-100):");
+                                      if (gradeInput == null) {
+                                          break;
+                                      }
+                                      try {
+                                          grade = Integer.parseInt(gradeInput);
+                                          if (grade < 0 || grade > 100) {
+                                              JOptionPane.showMessageDialog(null, "Invalid! Grade must be 0 to 100 only.");
+                                          } else {
+                                              valid = true;
+                                          }
+                                      } catch (NumberFormatException e) {
+                                          JOptionPane.showMessageDialog(null, "Invalid! Please enter a number only, not letters.");
+                                      }
+                                  }
+                                 grades[count][i] = grade;
                             }
 
-                           average [count] = {grades[count][0] + grades{count}{1} + grades{count}{2} / 3.0;
+                           average [count] = (grades[count][0] + grades[count][1] + grades[count][2]) / 3.0;
 
                               if (average[count] >=75)  {
                                   remarks[count] = "PASSED";
@@ -68,7 +80,7 @@ public class StudentGradeTracker1 {
                             String output = "---STUDENT LIST---\n\n";
                             for (int i = 0; i < count; i++){
                                  output += "Name: " + names[i] + "\n";
-                                 output += "Grades: " + grades[i] + "\n";
+                                 output += "Grades: " + grades[i][0]+ "\n";
                                  output += "Average: " + String.format("%.2f", average[i]) + "\n";
                                  output += "Remarks: " + remarks[i] + "\n";
                                  output += "Name: "-------------\n";
