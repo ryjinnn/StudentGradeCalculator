@@ -4,7 +4,10 @@ import javax.swing.JOptionPane;
 public class StudentGradeTracker1 {
  public static void main(String[] args) {
 
+        String[] names = new String [100];
         int[] grades = new int[100][3];
+        double[] average = new doubnle[100];
+        String[] remarks = new String[100];
         int count = 0;
 
         int choice = 0;
