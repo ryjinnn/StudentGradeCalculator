@@ -80,10 +80,10 @@ public class StudentGradeTracker1 {
                             String output = "---STUDENT LIST---\n\n";
                             for (int i = 0; i < count; i++){
                                  output += "Name: " + names[i] + "\n";
-                                 output += "Grades: " + grades[i][0]+ "\n";
+                                 output += "Grades: " + grades[i][0] + ", " + grades[i][1] + ", " + grades[i][2] + "\n";
                                  output += "Average: " + String.format("%.2f", average[i]) + "\n";
                                  output += "Remarks: " + remarks[i] + "\n";
-                                 output += "Name: "-------------\n";
+                                 output += "--------------------\n";
                             }
                                 JOptionPane.showMessageDialog(null, output);
                             break;
@@ -91,9 +91,11 @@ public class StudentGradeTracker1 {
                      case 3:
                         
                         String search = JOptionPane.showInputDialog("Enter name to search:");
-                        boolean found = false;
-
-                        for (int i = 0; i < count; i++) {
+                         if (search == null) {
+                              break;
+                         }
+                         boolean found = false;
+                         for (int i = 0; i < count; i++) {
                             if (names[i].equalsIgnoreCase(search)) {
                                 String output = "FOUND!\n\n";
                                 output += "Name: " + names[i] + "\n";
