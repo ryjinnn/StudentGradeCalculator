@@ -25,19 +25,12 @@
 **IDE**: Apache NetBeans
 
 
-# How to Run
+## How to Run
 
-**Option 1: Using Apache NetBeans** (Recommended)
-1. Clone or download this repository to your computer.
-2. Open the project folder in **Apache NetBeans** (or any Java IDE).
-3. Locate `StudentGradeTracker1.java` inside the `com.mycompany.studentgradetracker1` package.
-4. Run the file by right-clicking it and selecting **Run File** (or press `Shift + F6`).
-
-**Option 2: Copy and Paste the Raw Code**
 1. Open the `StudentGradeTracker1.java` file in this repository and copy the raw code.
-2. Open any Java IDE (e.g., NetBeans, Eclipse, IntelliJ, VS Code) and create a new Java project/file.
-3. Paste the code into your new file *(Note: Remove or update the `package com.mycompany.studentgradetracker1;` line at the top to match your own project's package name)*.
-4. Compile and run the program.
+2. Open any Java IDE (e.g. Apache NetBeans) and create a new Java project/file.
+3. Paste the code into your new file *(Note: Remove or update the `package com.mycompany.studentgradetracker1;` line at the top to match your project's package name)*.
+4. Run the program (`Shift + F6` in NetBeans).
 
 # Contributors
    
