@@ -38,23 +38,33 @@ public class StudentGradeTracker1 {
 
                            if (average[count] >=75)  {
                                remarks[count] = "PASSED";
-                           } else{
+                           }else{
                                remarks[count] = "FAILED";
                            }
-
-                           count++;
-                           JOptionPane.showMessageDialog(null, "Student added!");
+                            count++;
+                            JOptionPane.showMessageDialog(null, "Student added!");
                            break;
 
                     case 2:
-                        
-
-                            JOptionPane.showMessageDialog(null, "No students yet.");
-                        break;
+                        if (count == 0){
+                            JOptionPane.showMessageDialog(null,"No students yet. ");
+                        }else{
+                            String output = "---STUDENT LIST---\n\n";
+                            for (int i = 0; i < count; i++){
+                                 output += "Name: " + names[i] + "\n";
+                                 output += "Grades: " + grades[i] + "\n";
+                                 output += "Average: " + average[i] + "\n";
+                                 output += "Remarks: " + remarks[i] + "\n";
+                                 output += "Name: "-------------\n";
+                            }
+                                JOptionPane.showMessageDialog(null, output);
+                            break;
 
                     case 3:
                        
                         String search = JOptionPane.showInputDialog("Enter name to search:");
+                        ;
+                     
                                 break;
                             
                       
