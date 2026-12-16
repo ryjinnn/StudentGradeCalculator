@@ -21,7 +21,29 @@ public class StudentGradeTracker1 {
                     case 1:
                        
                         String name = JOptionPane.showInputDialog("Enter student name:");
-                        break;
+                        names[count] = name;
+
+                             for(int i=0;i<3;i++){
+                                 int grade = Integer.parseInt(JOptionPane.showInputDialog("Enter grade: ");
+
+                                 while (grade<0||grade>100)  {
+                                     JOptionPane.showMessageDialog(null, "Invalid! Grade must be 0 to 100 only.");
+                                     grade = Integer.parseInt(JOptionPane.showInputDialog("Enter geade" + (i+1) + " (0-100):");
+                                 }
+                                 grades{count}{i} = grade;
+                            }
+
+                           average [count] = {grades[count][0] + grades{count}{1} + grades{count}{2} / 3.0;
+
+                           if (average[count] >=75)  {
+                               remarks[count] = "PASSED";
+                           } else{
+                               remarks[count] = "FAILED";
+                           }
+
+                           count++;
+                           JOptionPane.showMessageDialog(null, "Student added!");
+                           break;
 
                     case 2:
                         
