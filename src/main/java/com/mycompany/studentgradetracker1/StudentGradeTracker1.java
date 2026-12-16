@@ -5,8 +5,8 @@ public class StudentGradeTracker1 {
  public static void main(String[] args) {
 
         String[] names = new String [100];
-        int[] grades = new int[100][3];
-        double[] average = new doubnle[100];
+        int[][] grades = new int[100][3];
+        double[] average = new double[100];
         String[] remarks = new String[100];
         int count = 0;
         int choice = 0;
@@ -43,6 +43,7 @@ public class StudentGradeTracker1 {
                           names[count] = name;
 
                              for(int i=0;i<3;i++){
+                                  boolean valid = false;
                                   while (valid == false) {
                                       String gradeInput = JOptionPane.showInputDialog("Enter grade " + (i + 1) + " (0-100):");
                                       if (gradeInput == null) {
@@ -86,7 +87,7 @@ public class StudentGradeTracker1 {
                                  output += "--------------------\n";
                             }
                                 JOptionPane.showMessageDialog(null, output);
-                            break;
+                            } break;
 
                      case 3:
                         
