@@ -1,7 +1,7 @@
-package com.mycompany.studentgradetracker1;
+package com.mycompany.studentgradetracker;
 import javax.swing.JOptionPane;
 
-public class StudentGradeTracker1 {
+public class StudentGradeTracker {
  public static void main(String[] args) {
 
         String[] names = new String [100];
