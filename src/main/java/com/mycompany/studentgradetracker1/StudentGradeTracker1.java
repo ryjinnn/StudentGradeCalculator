@@ -114,10 +114,9 @@ public class StudentGradeTracker1 {
                         break;
                                               
                     case 4:
-                    
+                  
                         JOptionPane.showMessageDialog(null, "Goodbye!");
-                        
-                        break;
+                         break;
 
                     default:
                         JOptionPane.showMessageDialog(null, "Invalid choice!");
