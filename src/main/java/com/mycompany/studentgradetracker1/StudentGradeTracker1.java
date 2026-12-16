@@ -11,8 +11,7 @@ public class StudentGradeTracker1 {
         int count = 0;
         int choice = 0;
         int grade = 0;
-        boolean valid = false;
-
+       
             do {
                 String menu = "STUDENT GRADE TRACKER\n\n"
                             + "1 - Add Student\n"
