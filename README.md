@@ -2,7 +2,7 @@
 
   A simple Java desktop application built using JOptionPane dialog boxes that allows users to record, compute, and search student grades.
 
-# Features
+## Features
 
 **Add Student**: Input a student's name and three grades (validated between 0 and 100).
 
@@ -15,7 +15,7 @@
 **Input Validation**: Handles invalid inputs, empty names, and non-numeric entries gracefully.
 
 
-# Technologies Used
+## Technologies Used
                         
 
 **Language**: Java
@@ -32,7 +32,7 @@
 3. Paste the code into your new file *(Note: Remove or update the `package com.mycompany.studentgradetracker1;` line at the top to match your project's package name)*.
 4. Run the program (`Shift + F6` in NetBeans).
 
-# Contributors
+## Contributors
    
 
 • Regine Grace Butlay
