@@ -56,7 +56,7 @@ public class StudentGradeTracker1 {
                             for (int i = 0; i < count; i++){
                                  output += "Name: " + names[i] + "\n";
                                  output += "Grades: " + grades[i] + "\n";
-                                 output += "Average: " + average[i] + "\n";
+                                 output += "Average: " + String.format("%.2f", average[i]) + "\n";
                                  output += "Remarks: " + remarks[i] + "\n";
                                  output += "Name: "-------------\n";
                             }
@@ -73,7 +73,7 @@ public class StudentGradeTracker1 {
                                 String output = "FOUND!\n\n";
                                 output += "Name: " + names[i] + "\n";
                                 output += "Grades: " + grades[i][0] + ", " + grades[i][1] + ", " + grades[i][2] + "\n";
-                                output += "Average: " + average[i] + "\n";
+                                output += "Average: " + String.format("%.2f", average[i]) + "\n";
                                 output += "Remarks: " + remarks[i];
                                 JOptionPane.showMessageDialog(null, output);
                                 found = true;
