@@ -27,9 +27,9 @@
 
 ## How to Run
 
-1. Open the `StudentGradeTracker1.java` file in this repository and copy the raw code.
+1. Open the `StudentGradeTracker.java` file in this repository and copy the raw code.
 2. Open any Java IDE (e.g. Apache NetBeans) and create a new Java project/file.
-3. Paste the code into your new file *(Note: Remove or update the `package com.mycompany.studentgradetracker1;` line at the top to match your project's package name)*.
+3. Paste the code into your new file *(Note: Remove or update the `package com.mycompany.studentgradetracker;` line at the top to match your project's package name)*.
 4. Run the program (`Shift + F6` in NetBeans).
 
 ## Contributors
