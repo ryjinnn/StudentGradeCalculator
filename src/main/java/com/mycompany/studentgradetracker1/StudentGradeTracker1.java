@@ -36,14 +36,14 @@ public class StudentGradeTracker1 {
 
                            average [count] = {grades[count][0] + grades{count}{1} + grades{count}{2} / 3.0;
 
-                           if (average[count] >=75)  {
-                               remarks[count] = "PASSED";
-                           }else{
-                               remarks[count] = "FAILED";
-                           }
-                            count++;
-                            JOptionPane.showMessageDialog(null, "Student added!");
-                           break;
+                              if (average[count] >=75)  {
+                                  remarks[count] = "PASSED";
+                              }else{
+                                  remarks[count] = "FAILED";
+                              }
+                               count++;
+                               JOptionPane.showMessageDialog(null, "Student added!");
+                              break;
 
                     case 2:
                         if (count == 0){
