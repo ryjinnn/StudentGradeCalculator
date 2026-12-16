@@ -9,7 +9,6 @@ public class StudentGradeTracker1 {
         double[] average = new doubnle[100];
         String[] remarks = new String[100];
         int count = 0;
-
         int choice = 0;
 
             do {
@@ -19,13 +18,27 @@ public class StudentGradeTracker1 {
                             + "3 - Search Student\n"
                             + "4 - Exit\n\n"
                             + "Enter choice: ";
-                choice = Integer.parseInt(JOptionPane.showInputDialog(menu));
+                 String choiceInput = JOptionPane.showInputDialog(menu);
+                   if (choiceInput == null) {
+                       choice = 4;
+                   } else {
+                       try {
+                           choice = Integer.parseInt(choiceInput);
+                       } catch (NumberFormatException e) {
+                           JOptionPane.showMessageDialog(null, "Invalid! Please enter a number only.");
+                           choice = 0;
+                           continue;
+                       }
+                   }
 
                 switch (choice) {
                     case 1:
-                       
-                        String name = JOptionPane.showInputDialog("Enter student name:");
-                        names[count] = name;
+                       String name = JOptionPane.showInputDialog("Enter student name:");
+                          if (name == null || name.trim().isEmpty()) {
+                            JOptionPane.showMessageDialog(null, "Name cannot be empty!");
+                            break;
+                          }
+                          names[count] = name;
 
                              for(int i=0;i<3;i++){
                                  int grade = Integer.parseInt(JOptionPane.showInputDialog("Enter grade: ");
