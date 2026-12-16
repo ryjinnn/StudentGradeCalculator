@@ -60,14 +60,29 @@ public class StudentGradeTracker1 {
                                 JOptionPane.showMessageDialog(null, output);
                             break;
 
-                    case 3:
-                       
+                     case 3:
+                        
                         String search = JOptionPane.showInputDialog("Enter name to search:");
-                        ;
-                     
+                        boolean found = false;
+
+                        for (int i = 0; i < count; i++) {
+                            if (names[i].equalsIgnoreCase(search)) {
+                                String output = "FOUND!\n\n";
+                                output += "Name: " + names[i] + "\n";
+                                output += "Grades: " + grades[i][0] + ", " + grades[i][1] + ", " + grades[i][2] + "\n";
+                                output += "Average: " + average[i] + "\n";
+                                output += "Remarks: " + remarks[i];
+                                JOptionPane.showMessageDialog(null, output);
+                                found = true;
                                 break;
-                            
-                      
+                            }
+                        }
+
+                        if (found == false) {
+                            JOptionPane.showMessageDialog(null, "Student not found.");
+                        }
+                        break;
+                                              
                     case 4:
                     
                         JOptionPane.showMessageDialog(null, "Goodbye!");
