@@ -46,7 +46,7 @@ public class StudentGradeTracker {
                                   while (valid == false) {
                                       String gradeInput = JOptionPane.showInputDialog("Enter grade " + (i + 1) + " (0-100):");
                                       if (gradeInput == null) {
-                                          break;
+                                          continue;
                                       }
                                       try {
                                           grade = Integer.parseInt(gradeInput);
